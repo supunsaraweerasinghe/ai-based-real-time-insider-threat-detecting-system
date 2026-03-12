@@ -1,0 +1,6 @@
+user,pc,to,content,attachments,date,size
+alice,PC-01,external@gmail.com,Confidential data attached,1,2025-12-23 22:30:00,5000
+bob,PC-02,competitor@company.com,Company financials,1,2025-12-23 18:45:00,8000
+charlie,PC-03,personal@yahoo.com,Sensitive information,1,2025-12-23 23:15:00,12000
+david,PC-04,bob,Normal message,0,2025-12-23 14:00:00,200
+eve,PC-05,alice,Quick note,0,2025-12-23 10:30:00,150

@@ -1,0 +1,31 @@
+
+================================================================================
+INSIDER THREAT DETECTION SYSTEM - EVALUATION REPORT
+Generated: 2026-02-01 14:19:24
+================================================================================
+
+DETECTION STATISTICS:
+--------------------
+Total Alerts: 43
+HIGH Severity: 19
+MEDIUM Severity: 14
+LOW Severity: 10
+
+RISK SCORE ANALYSIS:
+-------------------
+Average Risk Score: 0.610
+Highest Risk: 0.770
+Lowest Risk: 0.390
+
+MITIGATION ACTIONS:
+------------------
+Emails Sent: 19
+Logged Only: 24
+
+TOP USERS BY ALERTS:
+-------------------
+518d876329: 9 alerts
+5afd61dfea: 6 alerts
+7dbea11885: 3 alerts
+a8cb8ddfc5: 2 alerts
+f5de20fe1b: 2 alerts

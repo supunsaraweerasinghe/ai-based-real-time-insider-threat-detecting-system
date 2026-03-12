@@ -1,0 +1,46 @@
+timestamp,user,severity,risk,explanation,action
+2026-02-23 10:36:38.064532,a8cb8ddfc5,HIGH,0.65,Hybrid AI+Rules detected anomaly (risk: 0.65); Email sent at night; Email contains attachment,Email Sent
+2026-02-23 10:36:38.088432,f5de20fe1b,LOW,0.39,Hybrid AI+Rules detected anomaly (risk: 0.39); Email contains attachment,Logged
+2026-02-23 10:36:38.176025,7dbea11885,MEDIUM,0.58,Hybrid AI+Rules detected anomaly (risk: 0.58); Email sent at night,Logged
+2026-02-23 10:36:38.274651,4c783e1127,MEDIUM,0.58,Hybrid AI+Rules detected anomaly (risk: 0.58); Email sent at night,Logged
+2026-02-23 10:36:38.334942,ea4c5c2b12,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:36:38.377484,49a2512706,MEDIUM,0.54,Hybrid AI+Rules detected anomaly (risk: 0.54); Email contains attachment,Logged
+2026-02-23 10:36:38.413054,14321ac2aa,LOW,0.46,Hybrid AI+Rules detected anomaly (risk: 0.46),Logged
+2026-02-23 10:36:43.112709,d5f058e9ca,HIGH,0.71,Hybrid AI+Rules detected anomaly (risk: 0.71); Email sent at night; Email contains attachment,Email Sent
+2026-02-23 10:36:43.178508,45c4acee74,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:36:43.207898,518d876329,MEDIUM,0.54,Hybrid AI+Rules detected anomaly (risk: 0.54); Email contains attachment,Logged
+2026-02-23 10:36:43.240662,3689b39ab1,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:36:47.515816,cbcd6f0c8e,HIGH,0.69,Hybrid AI+Rules detected anomaly (risk: 0.69); Email sent at night; Email contains attachment,Email Sent
+2026-02-23 10:36:47.585967,5afd61dfea,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:36:50.612905,0a25df7d76,HIGH,0.77,Hybrid AI+Rules detected anomaly (risk: 0.77); Large file accessed; File accessed at unusual hour; Executable file accessed,Email Sent
+2026-02-23 10:36:50.659010,1d35a2655d,MEDIUM,0.61,Hybrid AI+Rules detected anomaly (risk: 0.61); File accessed at unusual hour,Logged
+2026-02-23 10:36:54.472469,3adadb41bc,HIGH,0.73,Hybrid AI+Rules detected anomaly (risk: 0.73); Login at unusual hour,Email Sent
+2026-02-23 10:36:54.513316,9beb51c673,LOW,0.45,Hybrid AI+Rules detected anomaly (risk: 0.45); Login at unusual hour,Logged
+2026-02-23 10:36:59.676693,0336cec695,HIGH,0.73,Hybrid AI+Rules detected anomaly (risk: 0.73); Login at unusual hour,Email Sent
+2026-02-23 10:37:04.254750,3c2da61990,HIGH,0.73,Hybrid AI+Rules detected anomaly (risk: 0.73); Login at unusual hour,Email Sent
+2026-02-23 10:37:09.235217,558465b2f9,HIGH,0.73,Hybrid AI+Rules detected anomaly (risk: 0.73); Login at unusual hour,Email Sent
+2026-02-23 10:39:14.152867,a8cb8ddfc5,HIGH,0.65,Hybrid AI+Rules detected anomaly (risk: 0.65); Email sent at night; Email contains attachment,Email Sent
+2026-02-23 10:39:14.177006,f5de20fe1b,LOW,0.39,Hybrid AI+Rules detected anomaly (risk: 0.39); Email contains attachment,Logged
+2026-02-23 10:39:14.192367,7dbea11885,MEDIUM,0.58,Hybrid AI+Rules detected anomaly (risk: 0.58); Email sent at night,Logged
+2026-02-23 10:39:14.219413,4c783e1127,MEDIUM,0.58,Hybrid AI+Rules detected anomaly (risk: 0.58); Email sent at night,Logged
+2026-02-23 10:39:14.233750,ea4c5c2b12,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:39:14.249907,49a2512706,MEDIUM,0.54,Hybrid AI+Rules detected anomaly (risk: 0.54); Email contains attachment,Logged
+2026-02-23 10:39:14.262656,14321ac2aa,LOW,0.46,Hybrid AI+Rules detected anomaly (risk: 0.46),Logged
+2026-02-23 10:39:18.248745,d5f058e9ca,HIGH,0.71,Hybrid AI+Rules detected anomaly (risk: 0.71); Email sent at night; Email contains attachment,Email Sent
+2026-02-23 10:39:18.256591,45c4acee74,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:39:18.265794,518d876329,MEDIUM,0.54,Hybrid AI+Rules detected anomaly (risk: 0.54); Email contains attachment,Logged
+2026-02-23 10:39:18.276125,3689b39ab1,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:39:22.347133,cbcd6f0c8e,HIGH,0.69,Hybrid AI+Rules detected anomaly (risk: 0.69); Email sent at night; Email contains attachment,Email Sent
+2026-02-23 10:39:22.362234,5afd61dfea,LOW,0.48,Hybrid AI+Rules detected anomaly (risk: 0.48),Logged
+2026-02-23 10:39:23.981573,a8cb8ddfc5,MEDIUM,0.61,Hybrid AI+Rules detected anomaly (risk: 0.61); File accessed at unusual hour,Logged
+2026-02-23 10:39:23.990359,f5de20fe1b,LOW,0.43,Hybrid AI+Rules detected anomaly (risk: 0.43); Large file accessed; Executable file accessed,Logged
+2026-02-23 10:39:23.998116,7dbea11885,MEDIUM,0.61,Hybrid AI+Rules detected anomaly (risk: 0.61); File accessed at unusual hour,Logged
+2026-02-23 10:39:24.014982,4c783e1127,MEDIUM,0.61,Hybrid AI+Rules detected anomaly (risk: 0.61); File accessed at unusual hour,Logged
+2026-02-23 10:39:27.384749,49a2512706,HIGH,0.65,Hybrid AI+Rules detected anomaly (risk: 0.65); Large file accessed; Executable file accessed,Email Sent
+2026-02-23 10:39:27.403364,d5f058e9ca,MEDIUM,0.61,Hybrid AI+Rules detected anomaly (risk: 0.61); File accessed at unusual hour,Logged
+2026-02-23 10:39:31.356698,518d876329,HIGH,0.69,Hybrid AI+Rules detected anomaly (risk: 0.69); Large file accessed; Executable file accessed,Email Sent
+2026-02-23 10:39:35.247803,cbcd6f0c8e,HIGH,0.71,Hybrid AI+Rules detected anomaly (risk: 0.71); Large file accessed; File accessed at unusual hour,Email Sent
+2026-02-23 10:39:40.675606,3adadb41bc,HIGH,0.73,Hybrid AI+Rules detected anomaly (risk: 0.73); Login at unusual hour,Email Sent
+2026-02-23 10:39:40.678664,9beb51c673,LOW,0.45,Hybrid AI+Rules detected anomaly (risk: 0.45); Login at unusual hour,Logged
+2026-02-23 10:39:45.487888,e5a82439d2,HIGH,0.71,Hybrid AI+Rules detected anomaly (risk: 0.71); Login at unusual hour,Email Sent
+2026-02-23 10:39:48.661824,8462de02f2,HIGH,0.73,Hybrid AI+Rules detected anomaly (risk: 0.73); Login at unusual hour,Email Sent

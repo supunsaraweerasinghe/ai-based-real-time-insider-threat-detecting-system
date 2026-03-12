@@ -1,0 +1,6 @@
+user,filename,pc,size,date
+mallory,keylogger.exe,PC-10,2500000,2025-12-23 03:00:00
+mallory,company_data_dump.zip,PC-10,50000000,2025-12-23 02:30:00
+mallory,backdoor.exe,PC-10,3000000,2025-12-23 01:45:00
+trent,all_passwords.txt,PC-15,100000,2025-12-23 04:15:00
+trent,customer_database.sql,PC-15,80000000,2025-12-23 03:45:00

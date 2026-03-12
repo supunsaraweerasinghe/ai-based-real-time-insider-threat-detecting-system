@@ -1,0 +1,16 @@
+user,pc,to,content,attachments,date,size
+alice,PC-01,bob,Please review the report,1,12/23/2025 2:10,2000
+bob,PC-02,charlie,Setup instructions attached,1,12/23/2025 10:20,5000
+charlie,PC-03,david,Design files,0,12/23/2025 23:00,400
+david,PC-04,eve,Check the video,1,12/23/2025 14:15,15000
+eve,PC-05,frank,Data update,0,12/23/2025 3:45,300
+frank,PC-06,grace,Presentation draft,0,12/23/2025 18:40,2000
+grace,PC-07,heidi,Script attached,1,12/23/2025 21:05,5000
+heidi,PC-08,ivan,Notes,0,12/23/2025 8:10,100
+ivan,PC-09,judy,Archive files,1,12/23/2025 1:00,12000
+judy,PC-10,mallory,Slides ready,0,12/23/2025 19:20,3000
+mallory,PC-11,nancy,Installer attached,1,12/23/2025 22:25,8000
+nancy,PC-12,oscar,Summary document,0,12/23/2025 7:35,400
+oscar,PC-13,peggy,Charts,0,12/23/2025 12:45,500
+peggy,PC-14,trent,Movie file,1,12/23/2025 5:15,15000
+trent,PC-15,alice,Python code,0,12/23/2025 20:05,600
